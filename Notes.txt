@@ -1,0 +1,14 @@
+1.Install typescript globally
+npm i -g typescript
+
+2.Check typescript version  
+tsc --version
+
+3. Initialize Proect
+npm init -y
+
+4. Install typescript 
+npm install --save-dev typescript
+
+5. Install TS config
+npx tsc --init
